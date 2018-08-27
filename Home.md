@@ -8,7 +8,7 @@ The following scripts are used to extract the data generated on the SmartThings 
 
 _(Note that Smart Things only stores data for 7 days)_ 
 
-* ST_to_googleSheets -> Extracts information from SmartThings and puts it on google sheets. The google sheets runs another script which gets the data from smarts things and updates it every 4 mins.
+* ST_to_googleSheets -> Extracts information from SmartThings and puts it on google sheets. The google sheets runs another script which gets the data from smarts things and updates it every 4 mins.To run the additional script on the google sheet, the code edited on the script editor needs to be deployed as an app. The URL for the app needs to be pasted on the Smart Things companion app on the mobile device. 
 
 * ST_to_googleS_to_firebase -> Sends the data from the above mentioned google sheets to a firebase app's database on the 
 ubilab's firebase account ([Firebase App](https://console.firebase.google.com/project/smart-things-logger/overview)) (Apps name is smart-things-logger) 
