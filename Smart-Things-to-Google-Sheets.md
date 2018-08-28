@@ -41,4 +41,5 @@ In order for the Smart App to work, you need to authorize which smart devices th
 **2.** Click on My Smart Apps and add the Event Logger App.
 
 **3.** Select the Smart Devices you want to app to access. The state information of all theses devices will be accessible by the Smart App and shared on the google sheets. 
+This activates the Smart 
 
