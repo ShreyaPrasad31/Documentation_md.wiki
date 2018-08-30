@@ -96,3 +96,26 @@ The following boolean variables
 ```
 These variables were decided according to the needs of the CARE Platform taking inspiration from the Impact Compact Data Set shared by UHN. 
 
+### To change the fields being exported as the output
+
+Go to ```syntha\src\main\java\org\mitra\synthea\export```
+
+For changing export option in csv files, edit CSVExporter.java 
+
+Change the ```writeCSVHeaders()``` function
+And add the corresponding function. For example; the Vital Signs function was linked from person.vitalSigns 
+
+
+To change the descriptive statistics of the Vital Signs, modify ```synthea\src\main\resources\biometrics.yml``` file
+
+To change the output options after running the simulator , modify ```synthea\src\main\resources\synthea.properties```
+
+For more help, refer to the original documentation ; [Docs](https://github.com/synthetichealth/synthea/wiki)
+
+
+### Module Builder
+You can use the [Module Builder ](https://synthetichealth.github.io/module-builder/) to edit or create new modules
+
+The module created for the CARE project can be found at ```synthea\src\main\resources\modules\final_module.json```
+
+This module was created after analyzing the Impact Compact 100 patient data. The same module can be referenced for adding additional variables to the data. 
